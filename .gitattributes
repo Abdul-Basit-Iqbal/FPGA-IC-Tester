@@ -1,0 +1,4 @@
+# Keep line endings correct on every operating system
+* text=auto
+*.bat text eol=crlf
+*.sh  text eol=lf
