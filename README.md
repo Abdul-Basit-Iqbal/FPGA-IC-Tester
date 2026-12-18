@@ -101,7 +101,7 @@ Install [Icarus Verilog](https://bleyer.org/icarus/) (Windows) or
 sim\run_sim.bat            :: Windows
 ```
 ```sh
-./sim/run_sim.sh           # Linux / macOS
+sh sim/run_sim.sh          # Linux / macOS
 ```
 
 You should see the UART text the board would print, ending with
